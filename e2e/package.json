@@ -19,16 +19,16 @@
     "@atblob/cli": "workspace:*"
   },
   "devDependencies": {
-    "@atproto/dev-env": "0.7.13",
-    "@testcontainers/redis": "12.2.1",
-    "@types/node": "26.6.6",
+    "@atproto/dev-env": "0.7.29",
+    "@testcontainers/redis": "12.2.2",
+    "@types/node": "26.6.11",
     "get-port": "7.2.0",
-    "multiformats": "14.0.5",
+    "multiformats": "14.0.8",
     "prettier": "3.10.1",
     "prettier-plugin-pkg": "0.22.1",
-    "sharp": "0.35.5",
-    "testcontainers": "12.2.1",
-    "vitest": "5.1.0"
+    "sharp": "0.35.6",
+    "testcontainers": "12.2.2",
+    "vitest": "5.1.2"
   },
   "prettier": {
     "plugins": [
