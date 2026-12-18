@@ -17,7 +17,7 @@ COPY tsconfig.base.json ./tsconfig.base.json
 RUN pnpm turbo run build --filter=@atblob/cli
 RUN pnpm deploy --filter=@atblob/cli --prod /app/deploy
 
-FROM gcr.io/distroless/nodejs24-debian12:nonroot AS runner
+FROM gcr.io/distroless/nodejs26-debian13:nonroot AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 ENV LOG_FORMAT=json
