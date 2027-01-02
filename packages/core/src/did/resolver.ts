@@ -28,6 +28,7 @@ export const createPdsResolver = (deps: {
     plcDirectoryUrl: deps.plcDirectoryUrl,
     didCache: deps.didCache,
     fetch: deps.didFetch,
+    safeFetch: deps.didFetch,
   });
 
   const resolvePdsEndpoint = async (did: Did): Promise<URL> => {
